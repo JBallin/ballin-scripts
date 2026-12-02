@@ -19,7 +19,7 @@ jobs:
       checks: write
       issues: write
       id-token: write
-    uses: JBallin/claude-review-runtime/.github/workflows/claude-review.yml@b980cb20615e2454f57e11ceb60aed6550c84ca5
+    uses: JBallin/claude-review-runtime/.github/workflows/claude-review.yml@71ad88ac4c1be9a4791869d66beb15245830caf3
     with:
       model: opus
       effort: medium
