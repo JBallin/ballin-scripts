@@ -28,7 +28,9 @@ update every app on your Mac.
 
 Make `ballin update` a regular habit at a convenient maintenance time. Save your
 work first: Homebrew cask updates may quit running apps, and macOS updates may
-require a restart. Leave time to review output and address failures. Ballin
+require a restart. Ballin does not request an automatic restart; if macOS says
+a restart is required, restart when you’re ready. Leave time to review output
+and address failures. Ballin
 does not install a recurring schedule for you. See [Supported capabilities](capabilities.md#ballin-update)
 for the integrations and [update settings](optional-capabilities.md#ballin-update-settings)
 to choose optional stages.
